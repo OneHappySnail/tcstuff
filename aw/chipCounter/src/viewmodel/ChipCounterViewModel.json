@@ -1,0 +1,21 @@
+{
+    "schemaVersion": "1.0.0",
+    "lifecycleHooks": {
+        "render": "render"
+    },
+    "data": {
+        "propertyName": "release_status_list",
+        "withLabel": true
+    },
+    "actions": {
+        "render": {
+            "method": "renderFunction",
+            "deps": "js/ChipCounterService"
+        }
+    },
+    "i18n": {
+        "chipLabel": [
+            "ChipCounterMessages"
+        ]
+    }
+}

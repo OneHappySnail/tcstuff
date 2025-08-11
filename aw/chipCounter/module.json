@@ -1,0 +1,5 @@
+{
+    "name": "chipCounter",
+    "description": "This is the chipCounter module",
+    "skipAudit": true
+}
